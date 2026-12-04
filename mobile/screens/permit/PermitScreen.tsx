@@ -29,6 +29,7 @@ export default function NativePermitScreen() {
 	const navigation = useNavigation()
 	const [snackbarVisible, setSnackbarVisible] = useState(false)
 	const [snackbarMessage, setSnackbarMessage] = useState("")
+	const [snackbarKey, setSnackbarKey] = useState(0)
 	const [snackbarType, setSnackbarType] = useState<"success" | "error">(
 		"success",
 	)
@@ -97,6 +98,7 @@ export default function NativePermitScreen() {
 	) => {
 		setSnackbarMessage(message)
 		setSnackbarType(type)
+		setSnackbarKey((currentKey) => currentKey + 1)
 		setSnackbarVisible(true)
 	}
 
@@ -179,6 +181,7 @@ export default function NativePermitScreen() {
 	}
 
 	const onPressRetry = async () => {
+		hideSnackbar()
 		const result = await retrySyncPermit(permitId)
 
 		if (result.ok) {
@@ -376,6 +379,7 @@ export default function NativePermitScreen() {
 				</Button>
 			</View>
 			<Snackbar
+				key={snackbarKey}
 				visible={snackbarVisible}
 				onDismiss={hideSnackbar}
 				duration={3500}
