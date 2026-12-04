@@ -18,7 +18,6 @@ Backend unit, API, and admin browser tests are documented in
 - `npm run db -- seed regionals`: Creates or updates the department, regional, and community catalog.
 - `npm run db -- seed users`: Creates or updates the development mobile users.
 - `npm run db -- seed asg`: Creates or updates the development permits and their assignments.
-- `npm run db -- seed asg-reset`: Deletes synced field data for seeded permits and returns them to `assigned`.
 
 ## Type Sections
 
