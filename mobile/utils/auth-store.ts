@@ -1,8 +1,41 @@
 import { login as loginRequest } from "@api"
 import type { MobileAuthUser } from "@definitions/types"
 import AsyncStorage from "@react-native-async-storage/async-storage"
+import * as SecureStore from "expo-secure-store"
 import { create } from "zustand"
-import { createJSONStorage, persist } from "zustand/middleware"
+import {
+	createJSONStorage,
+	persist,
+	type StateStorage,
+} from "zustand/middleware"
+
+const AUTH_STORAGE_KEY = "vicugna-mobile-auth"
+
+const secureAuthStorage: StateStorage = {
+	getItem: async (key) => {
+		const secureSession = await SecureStore.getItemAsync(key)
+
+		if (secureSession) {
+			await AsyncStorage.removeItem(key)
+			return secureSession
+		}
+
+		const legacySession = await AsyncStorage.getItem(key)
+		if (!legacySession) return null
+
+		await SecureStore.setItemAsync(key, legacySession)
+		await AsyncStorage.removeItem(key)
+		return legacySession
+	},
+	setItem: async (key, value) => {
+		await SecureStore.setItemAsync(key, value)
+		await AsyncStorage.removeItem(key)
+	},
+	removeItem: async (key) => {
+		await SecureStore.deleteItemAsync(key)
+		await AsyncStorage.removeItem(key)
+	},
+}
 
 type MobileAuthState = {
 	token: string | null
@@ -74,8 +107,8 @@ export const useMobileAuthStore = create<MobileAuthState>()(
 			clearError: () => set({ error: null }),
 		}),
 		{
-			name: "vicugna-mobile-auth",
-			storage: createJSONStorage(() => AsyncStorage),
+			name: AUTH_STORAGE_KEY,
+			storage: createJSONStorage(() => secureAuthStorage),
 			partialize: (state) => ({
 				token: state.token,
 				expiresAt: state.expiresAt,
