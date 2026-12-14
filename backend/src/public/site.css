@@ -218,30 +218,6 @@ h1 {
 	color: #806a55;
 }
 
-.privacy-page__language-switch {
-	display: flex;
-	width: fit-content;
-	gap: 0.25rem;
-	margin-bottom: 1.5rem;
-	padding: 0.25rem;
-	border-radius: 0.5rem;
-	background: #eee6d9;
-}
-
-.privacy-page__language-switch a {
-	padding: 0.5rem 0.75rem;
-	border-radius: 0.375rem;
-	color: #614f3e;
-	font-size: 0.875rem;
-	font-weight: 700;
-	text-decoration: none;
-}
-
-.privacy-page__language-switch a[aria-current="page"] {
-	color: #fff;
-	background: #6b9960;
-}
-
 .error-page {
 	display: grid;
 	min-height: 100vh;

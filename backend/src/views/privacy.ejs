@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="<%= language %>">
+<html lang="es">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,12 +12,6 @@
 		<main class="privacy-page">
 			<div class="privacy-page__content">
 				<a href="/" class="privacy-page__back">← Vicugna</a>
-				<nav class="privacy-page__language-switch" aria-label="Idioma / Language">
-					<a href="/privacy" <%- language === "es" ? 'aria-current="page"' : "" %>>Español</a>
-					<a href="/privacy/en" <%- language === "en" ? 'aria-current="page"' : "" %>>English</a>
-				</nav>
-
-				<% if (language === "es") { %>
 				<article class="privacy-page__language" lang="es">
 					<h1>Política de privacidad de Vicugna</h1>
 					<p class="privacy-page__effective-date">Vigente desde el 14 de diciembre de 2026</p>
@@ -67,57 +61,6 @@
 						Actualizaremos esta política cuando cambie de forma relevante el tratamiento de información. La versión vigente siempre estará disponible en esta página y dentro de la aplicación.
 					</p>
 				</article>
-				<% } else { %>
-				<article class="privacy-page__language" lang="en">
-					<h1>Vicugna Privacy Policy</h1>
-					<p class="privacy-page__effective-date">Effective December 14, 2026</p>
-
-					<p>
-						This policy explains how the Vicugna Android application and website handle information. For privacy questions, contact <a href="mailto:dmaydanadev@gmail.com">dmaydanadev@gmail.com</a>.
-					</p>
-
-					<h2>Information we handle</h2>
-					<ul>
-						<li><strong>Account information:</strong> first and last names, phone number, email address, role, and account status. Passwords are stored only as hashes.</li>
-						<li><strong>Permits and fieldwork:</strong> assignments, communities, seasons, permit numbers, dates, times, precise coordinates, responsible personnel, and vicuña and fiber-management data.</li>
-						<li><strong>Participants:</strong> first and last names, identity number, gender, signature, and notes.</li>
-						<li><strong>Technical information:</strong> authentication session, connectivity status, and technical request data, such as IP address, that may be processed by our infrastructure providers.</li>
-					</ul>
-
-					<h2>How we use information</h2>
-					<p>
-						We use it to authenticate users, assign permits, record fieldwork, synchronize devices, resolve synchronization conflicts, generate reports, administer the service, and protect it from misuse. Vicugna does not sell personal data or contain advertising.
-					</p>
-
-					<h2>Location</h2>
-					<p>
-						Vicugna requests precise location only when the user selects the option to fill coordinates using GPS. It does not track location in the background.
-					</p>
-
-					<h2>Storage, synchronization, and third parties</h2>
-					<p>
-						The application stores downloaded permits and created records on the device to support offline work. When synchronizing, it transmits those records to the Vicugna service using HTTPS encryption in transit.
-					</p>
-					<p>
-						Authorized organization administrators and users can access information required for their responsibilities. Render and Neon process information to host the service and database. Expo and Google Play may process technical information required to distribute and update the application. These providers may process data outside Bolivia and operate under their own terms and security measures.
-					</p>
-
-					<h2>Security</h2>
-					<p>
-						We use access controls, hashed passwords, HTTPS connections, and operating-system-protected storage for the mobile session. No system is completely infallible, but we limit access and information handling to what is necessary to operate Vicugna.
-					</p>
-
-					<h2>Retention and deletion</h2>
-					<p>
-						We retain account data for as long as needed to provide and administer the service. Permit and fieldwork records may be retained as institutional and operational records after an account is deactivated. To request access to, correction of, or deletion of personal data, contact <a href="mailto:dmaydanadev@gmail.com">dmaydanadev@gmail.com</a>. We will evaluate the request and delete or correct the information when no institutional or legal obligation requires its retention.
-					</p>
-
-					<h2>Changes</h2>
-					<p>
-						We will update this policy when our handling of information changes materially. The current version will always be available on this page and inside the application.
-					</p>
-				</article>
-				<% } %>
 			</div>
 		</main>
 	</body>

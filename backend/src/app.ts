@@ -150,14 +150,6 @@ export async function createApp() {
 	app.get("/privacy", (_req: Request, res: Response) => {
 		res.render("privacy", {
 			pageTitle: "Política de privacidad | Vicugna",
-			language: "es",
-		})
-	})
-
-	app.get("/privacy/en", (_req: Request, res: Response) => {
-		res.render("privacy", {
-			pageTitle: "Privacy Policy | Vicugna",
-			language: "en",
 		})
 	})
 
