@@ -76,11 +76,10 @@ export default function PrivacyPolicyScreen() {
 							Vigente desde el 14 de diciembre de 2026
 						</PolicyParagraph>
 						<PolicyParagraph>
-							Vicugna es mantenida por Daniel Maydana Morales.
 							Esta política explica cómo la aplicación Android y
 							el sitio de Vicugna tratan la información. Para
 							consultas de privacidad, escribe a
-							maydanachi@gmail.com.
+							dmaydanadev@gmail.com.
 						</PolicyParagraph>
 
 						<PolicySection title="Información que tratamos">
@@ -168,7 +167,7 @@ export default function PrivacyPolicyScreen() {
 								institucionales y operativos aun después de
 								desactivar una cuenta. Para solicitar acceso,
 								corrección o eliminación de datos personales,
-								escribe a maydanachi@gmail.com. Evaluaremos la
+								escribe a dmaydanadev@gmail.com. Evaluaremos la
 								solicitud y eliminaremos o corregiremos la
 								información cuando no exista una obligación
 								institucional o legal de conservarla.
@@ -196,10 +195,9 @@ export default function PrivacyPolicyScreen() {
 							Effective December 14, 2026
 						</PolicyParagraph>
 						<PolicyParagraph>
-							Vicugna is maintained by Daniel Maydana Morales.
 							This policy explains how the Vicugna Android
 							application and website handle information. For
-							privacy questions, contact maydanachi@gmail.com.
+							privacy questions, contact dmaydanadev@gmail.com.
 						</PolicyParagraph>
 
 						<PolicySection title="Information we handle">
@@ -280,7 +278,7 @@ export default function PrivacyPolicyScreen() {
 								institutional and operational records after an
 								account is deactivated. To request access to,
 								correction of, or deletion of personal data,
-								contact maydanachi@gmail.com. We will evaluate
+								contact dmaydanadev@gmail.com. We will evaluate
 								the request and delete or correct the
 								information when no institutional or legal
 								obligation requires its retention.
