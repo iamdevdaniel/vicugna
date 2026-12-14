@@ -6,6 +6,7 @@ type PermitRouteParams = {
 export const ROUTES = {
 	HOME: "/",
 	LOGIN: "/login",
+	PRIVACY: "/privacy",
 	OVERVIEW: ({ permitId, permitNumber }: PermitRouteParams) => ({
 		pathname: "/[permitId]" as const,
 		params: { permitId, permitNumber },

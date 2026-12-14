@@ -107,12 +107,19 @@ export default function NativeLoginScreen() {
 						<Text
 							variant="titleLarge"
 							style={{
+								flex: 1,
 								color: theme.colors.onSurface,
 								fontWeight: "700",
 							}}
 						>
 							Inicio de sesión
 						</Text>
+						<IconButton
+							icon="shield-account-outline"
+							accessibilityLabel="Abrir política de privacidad"
+							onPress={() => router.push(ROUTES.PRIVACY)}
+							style={{ margin: 0 }}
+						/>
 					</View>
 					<View style={{ gap: 12 }}>
 						<TextInput

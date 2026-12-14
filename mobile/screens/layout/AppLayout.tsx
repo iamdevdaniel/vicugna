@@ -35,6 +35,12 @@ export default function NativeAppLayout() {
 							options={{ headerShown: false }}
 						/>
 						<Stack.Screen
+							name="privacy"
+							options={{
+								headerTitle: "Política de privacidad",
+							}}
+						/>
+						<Stack.Screen
 							name="[permitId]"
 							options={{ headerShown: false }}
 						/>

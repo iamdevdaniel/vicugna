@@ -11,12 +11,14 @@ type HomeUserHeaderProps = {
 	user: MobileAuthUser | null
 	onLogin: () => void
 	onLogout: () => void
+	onPrivacyPolicy: () => void
 }
 
 export function HomeUserHeader({
 	user,
 	onLogin,
 	onLogout,
+	onPrivacyPolicy,
 }: HomeUserHeaderProps) {
 	const [isAccountMenuVisible, setIsAccountMenuVisible] = useState(false)
 	const avatar = user ? toSvg(user.avatarSeed, 44) : null
@@ -100,6 +102,7 @@ export function HomeUserHeader({
 				onDismiss={() => setIsAccountMenuVisible(false)}
 				onLogin={onLogin}
 				onLogout={onLogout}
+				onPrivacyPolicy={onPrivacyPolicy}
 			/>
 		</>
 	)

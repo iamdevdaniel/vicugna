@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="<%= language %>">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="application-version" content="<%= appVersion %>" />
+		<title><%= pageTitle %></title>
+		<link rel="icon" type="image/png" href="<%= faviconPath %>" />
+		<link rel="stylesheet" href="/site.css" />
+	</head>
+	<body>
+		<main class="privacy-page">
+			<div class="privacy-page__content">
+				<a href="/" class="privacy-page__back">← Vicugna</a>
+				<nav class="privacy-page__language-switch" aria-label="Idioma / Language">
+					<a href="/privacy" <%- language === "es" ? 'aria-current="page"' : "" %>>Español</a>
+					<a href="/privacy/en" <%- language === "en" ? 'aria-current="page"' : "" %>>English</a>
+				</nav>
+
+				<% if (language === "es") { %>
+				<article class="privacy-page__language" lang="es">
+					<h1>Política de privacidad de Vicugna</h1>
+					<p class="privacy-page__effective-date">Vigente desde el 14 de diciembre de 2026</p>
+
+					<p>
+						Vicugna es mantenida por Daniel Maydana Morales. Esta política explica cómo la aplicación Android y el sitio de Vicugna tratan la información. Para consultas de privacidad, escribe a <a href="mailto:maydanachi@gmail.com">maydanachi@gmail.com</a>.
+					</p>
+
+					<h2>Información que tratamos</h2>
+					<ul>
+						<li><strong>Cuenta:</strong> nombres, apellidos, teléfono, correo electrónico, rol y estado de la cuenta. Las contraseñas se guardan únicamente como hashes.</li>
+						<li><strong>Permisos y trabajo de campo:</strong> asignaciones, comunidades, temporadas, números de permiso, fechas, horarios, coordenadas precisas, responsables y datos de manejo de vicuñas y fibra.</li>
+						<li><strong>Participantes:</strong> nombres, apellidos, número de identidad, género, firma y notas.</li>
+						<li><strong>Información técnica:</strong> sesión de autenticación, estado de conectividad y datos técnicos de las solicitudes, como la dirección IP, que pueden ser procesados por nuestros proveedores de infraestructura.</li>
+					</ul>
+
+					<h2>Cómo usamos la información</h2>
+					<p>
+						La usamos para autenticar usuarios, asignar permisos, registrar trabajo de campo, sincronizar dispositivos, resolver conflictos de sincronización, generar reportes, administrar el servicio y protegerlo contra uso indebido. Vicugna no vende datos personales ni contiene publicidad.
+					</p>
+
+					<h2>Ubicación</h2>
+					<p>
+						Vicugna solicita ubicación precisa solamente cuando el usuario pulsa la opción para completar coordenadas mediante GPS. No rastrea la ubicación en segundo plano.
+					</p>
+
+					<h2>Almacenamiento, sincronización y terceros</h2>
+					<p>
+						La aplicación guarda en el dispositivo los permisos descargados y los registros creados para permitir trabajo sin conexión. Al sincronizar, transmite esos registros cifrados en tránsito mediante HTTPS al servicio de Vicugna.
+					</p>
+					<p>
+						Los administradores y usuarios autorizados de la organización pueden acceder a la información necesaria para sus funciones. Render y Neon procesan información para alojar el servicio y la base de datos. Expo y Google Play pueden procesar información técnica necesaria para distribuir y actualizar la aplicación. Estos proveedores pueden procesar datos fuera de Bolivia y actúan bajo sus propias condiciones y medidas de seguridad.
+					</p>
+
+					<h2>Seguridad</h2>
+					<p>
+						Aplicamos controles de acceso, contraseñas con hash, conexiones HTTPS y almacenamiento protegido por el sistema operativo para la sesión móvil. Ningún sistema es completamente infalible, pero limitamos el acceso y la información tratada a lo necesario para operar Vicugna.
+					</p>
+
+					<h2>Conservación y eliminación</h2>
+					<p>
+						Conservamos los datos de cuenta mientras sean necesarios para brindar y administrar el servicio. Los registros de permisos y trabajo de campo pueden conservarse como registros institucionales y operativos aun después de desactivar una cuenta. Para solicitar acceso, corrección o eliminación de datos personales, escribe a <a href="mailto:maydanachi@gmail.com">maydanachi@gmail.com</a>. Evaluaremos la solicitud y eliminaremos o corregiremos la información cuando no exista una obligación institucional o legal de conservarla.
+					</p>
+
+					<h2>Cambios</h2>
+					<p>
+						Actualizaremos esta política cuando cambie de forma relevante el tratamiento de información. La versión vigente siempre estará disponible en esta página y dentro de la aplicación.
+					</p>
+				</article>
+				<% } else { %>
+				<article class="privacy-page__language" lang="en">
+					<h1>Vicugna Privacy Policy</h1>
+					<p class="privacy-page__effective-date">Effective December 14, 2026</p>
+
+					<p>
+						Vicugna is maintained by Daniel Maydana Morales. This policy explains how the Vicugna Android application and website handle information. For privacy questions, contact <a href="mailto:maydanachi@gmail.com">maydanachi@gmail.com</a>.
+					</p>
+
+					<h2>Information we handle</h2>
+					<ul>
+						<li><strong>Account information:</strong> first and last names, phone number, email address, role, and account status. Passwords are stored only as hashes.</li>
+						<li><strong>Permits and fieldwork:</strong> assignments, communities, seasons, permit numbers, dates, times, precise coordinates, responsible personnel, and vicuña and fiber-management data.</li>
+						<li><strong>Participants:</strong> first and last names, identity number, gender, signature, and notes.</li>
+						<li><strong>Technical information:</strong> authentication session, connectivity status, and technical request data, such as IP address, that may be processed by our infrastructure providers.</li>
+					</ul>
+
+					<h2>How we use information</h2>
+					<p>
+						We use it to authenticate users, assign permits, record fieldwork, synchronize devices, resolve synchronization conflicts, generate reports, administer the service, and protect it from misuse. Vicugna does not sell personal data or contain advertising.
+					</p>
+
+					<h2>Location</h2>
+					<p>
+						Vicugna requests precise location only when the user selects the option to fill coordinates using GPS. It does not track location in the background.
+					</p>
+
+					<h2>Storage, synchronization, and third parties</h2>
+					<p>
+						The application stores downloaded permits and created records on the device to support offline work. When synchronizing, it transmits those records to the Vicugna service using HTTPS encryption in transit.
+					</p>
+					<p>
+						Authorized organization administrators and users can access information required for their responsibilities. Render and Neon process information to host the service and database. Expo and Google Play may process technical information required to distribute and update the application. These providers may process data outside Bolivia and operate under their own terms and security measures.
+					</p>
+
+					<h2>Security</h2>
+					<p>
+						We use access controls, hashed passwords, HTTPS connections, and operating-system-protected storage for the mobile session. No system is completely infallible, but we limit access and information handling to what is necessary to operate Vicugna.
+					</p>
+
+					<h2>Retention and deletion</h2>
+					<p>
+						We retain account data for as long as needed to provide and administer the service. Permit and fieldwork records may be retained as institutional and operational records after an account is deactivated. To request access to, correction of, or deletion of personal data, contact <a href="mailto:maydanachi@gmail.com">maydanachi@gmail.com</a>. We will evaluate the request and delete or correct the information when no institutional or legal obligation requires its retention.
+					</p>
+
+					<h2>Changes</h2>
+					<p>
+						We will update this policy when our handling of information changes materially. The current version will always be available on this page and inside the application.
+					</p>
+				</article>
+				<% } %>
+			</div>
+		</main>
+	</body>
+</html>

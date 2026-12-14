@@ -21,6 +21,7 @@ type HomeAccountMenuProps = {
 	onDismiss: () => void
 	onLogin: () => void
 	onLogout: () => void
+	onPrivacyPolicy: () => void
 }
 
 export function HomeAccountMenu({
@@ -29,6 +30,7 @@ export function HomeAccountMenu({
 	onDismiss,
 	onLogin,
 	onLogout,
+	onPrivacyPolicy,
 }: HomeAccountMenuProps) {
 	const theme = useAppTheme()
 	const themeMode = useActiveThemeMode()
@@ -199,6 +201,14 @@ export function HomeAccountMenu({
 						>
 							Versión {mobilePackage.version}
 						</Text>
+						<Button
+							accessibilityLabel="Abrir política de privacidad"
+							mode="text"
+							compact
+							onPress={() => close(onPrivacyPolicy)}
+						>
+							Política de privacidad
+						</Button>
 						{user ? (
 							<Button
 								accessibilityLabel="Cerrar sesión"

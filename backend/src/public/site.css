@@ -162,6 +162,86 @@ h1 {
 	line-height: 1.5;
 }
 
+.landing__privacy {
+	display: inline-block;
+	margin-top: 0.75rem;
+	color: #59804f;
+	font-size: 0.8rem;
+}
+
+.privacy-page {
+	min-height: 100vh;
+	padding: 1.5rem;
+	background: #fffdf8;
+}
+
+.privacy-page__content {
+	width: 100%;
+	max-width: 48rem;
+	margin: 0 auto;
+}
+
+.privacy-page__back {
+	display: inline-block;
+	margin-bottom: 1.5rem;
+	color: #59804f;
+	font-weight: 700;
+}
+
+.privacy-page h1 {
+	font-size: clamp(2rem, 6vw, 3.25rem);
+}
+
+.privacy-page h2 {
+	margin: 2rem 0 0.75rem;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 1.5rem;
+}
+
+.privacy-page h3 {
+	margin: 1.5rem 0 0.5rem;
+	font-size: 1rem;
+}
+
+.privacy-page p,
+.privacy-page li {
+	color: #614f3e;
+	line-height: 1.65;
+}
+
+.privacy-page ul {
+	padding-left: 1.25rem;
+}
+
+.privacy-page__effective-date {
+	margin-top: 0.5rem;
+	color: #806a55;
+}
+
+.privacy-page__language-switch {
+	display: flex;
+	width: fit-content;
+	gap: 0.25rem;
+	margin-bottom: 1.5rem;
+	padding: 0.25rem;
+	border-radius: 0.5rem;
+	background: #eee6d9;
+}
+
+.privacy-page__language-switch a {
+	padding: 0.5rem 0.75rem;
+	border-radius: 0.375rem;
+	color: #614f3e;
+	font-size: 0.875rem;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.privacy-page__language-switch a[aria-current="page"] {
+	color: #fff;
+	background: #6b9960;
+}
+
 .error-page {
 	display: grid;
 	min-height: 100vh;

@@ -126,6 +126,10 @@ export default function NativeHomeScreen() {
 		router.replace(ROUTES.LOGIN)
 	}
 
+	const onOpenPrivacyPolicy = () => {
+		router.push(ROUTES.PRIVACY)
+	}
+
 	useEffect(() => {
 		if (!isAuthenticated) return
 
@@ -180,6 +184,7 @@ export default function NativeHomeScreen() {
 							user={isAuthenticated ? user : null}
 							onLogin={onGoToLogin}
 							onLogout={logout}
+							onPrivacyPolicy={onOpenPrivacyPolicy}
 						/>
 						{isAuthenticated ? (
 							<Button
