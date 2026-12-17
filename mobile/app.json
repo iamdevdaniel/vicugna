@@ -5,8 +5,8 @@
     "platforms": [
       "android"
     ],
-    "version": "1.4.3",
-    "runtimeVersion": "1.4",
+    "version": "1.5.0",
+    "runtimeVersion": "1.5",
     "updates": {
       "url": "https://u.expo.dev/a0de7245-1ed6-44cd-9495-86ecd499a78f"
     },
@@ -19,7 +19,7 @@
       "supportsTablet": true
     },
     "android": {
-      "versionCode": 8,
+      "versionCode": 9,
       "allowBackup": false,
       "adaptiveIcon": {
         "backgroundColor": "#ffffff"
